@@ -1,0 +1,8 @@
+- **Introduction**: https://medium.com/@office_61934/marketplace-backend-nestjs-solid-principles-and-folder-structure-82cc72a82490
+- **Environment Setup:** https://medium.com/@office_61934/marketplace-backend-baby-steps-setting-up-your-environment-for-nestjs-app-development-5797201f0d6e
+- **IDE Setup (VS Code):** https://medium.com/@office_61934/marketplace-backend-baby-steps-setting-up-visual-studio-code-for-nestjs-app-development-e866a26872cc
+- **GitHub Code Analysis:** https://medium.com/@office_61934/marketplace-app-github-code-analysis-1dbba8c2c7bc
+- **Building App Using GH Actions:** https://medium.com/@office_61934/marketplace-backend-building-a-nestjs-application-using-github-actions-b1181a52d918
+- **Compodoc Integration:** https://medium.com/@office_61934/marketplace-backend-integrating-compodoc-documentation-in-nestjs-project-with-github-actions-and-35b9127c6019
+- **Dockerizing Application:** https://medium.com/@office_61934/marketplace-backend-dockerizing-and-deploying-a-nestjs-application-to-github-with-github-actions-a300293ac88d
+- **Project Structure and SOLID principles:** https://medium.com/@office_61934/marketplace-backend-nestjs-solid-principles-and-folder-structure-82cc72a82490
