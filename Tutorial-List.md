@@ -6,3 +6,4 @@
 - **Compodoc Integration:** https://medium.com/@office_61934/marketplace-backend-integrating-compodoc-documentation-in-nestjs-project-with-github-actions-and-35b9127c6019
 - **Dockerizing Application:** https://medium.com/@office_61934/marketplace-backend-dockerizing-and-deploying-a-nestjs-application-to-github-with-github-actions-a300293ac88d
 - **Project Structure and SOLID principles:** https://medium.com/@office_61934/marketplace-backend-nestjs-solid-principles-and-folder-structure-82cc72a82490
+- **Integrating with swagger:** https://medium.com/@office_61934/marketplace-backend-how-to-integrate-swagger-in-a-nestjs-application-b779bf208662
