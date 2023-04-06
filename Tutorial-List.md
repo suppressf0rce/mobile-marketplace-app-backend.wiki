@@ -8,3 +8,4 @@
 - **Project Structure and SOLID principles:** https://medium.com/@office_61934/marketplace-backend-nestjs-solid-principles-and-folder-structure-82cc72a82490
 - **Integrating with swagger:** https://medium.com/@office_61934/marketplace-backend-how-to-integrate-swagger-in-a-nestjs-application-b779bf208662
 - **Prefixes and versioning:** https://medium.com/@office_61934/marketplace-backend-nestjs-global-prefixes-and-versioning-5757602b9f66
+- **Database connection and docker-compose:** https://medium.com/@office_61934/marketplace-backend-database-connection-docker-compose-7cd0df0675e5
